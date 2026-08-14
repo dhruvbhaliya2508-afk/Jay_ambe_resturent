@@ -1,0 +1,271 @@
+﻿<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Delivery - Jay Ambe Restaurant</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Libre+Caslon+Text:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#ffedec",
+                        "surface": "#fff8f7",
+                        "secondary": "#835500",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "inverse-primary": "#ffb4a8",
+                        "on-primary-fixed-variant": "#8f0f07",
+                        "on-surface-variant": "#5a413d",
+                        "inverse-surface": "#3f2b2b",
+                        "secondary-container": "#feae2c",
+                        "on-tertiary-container": "#4e3d00",
+                        "secondary-fixed": "#ffddb4",
+                        "on-tertiary-fixed": "#241a00",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#e2bfb9",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-container-high": "#ffe1e0",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#800000",
+                        "on-primary-container": "#ff8371",
+                        "tertiary-container": "#cba72f",
+                        "on-secondary-container": "#6b4500",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "primary": "#570000",
+                        "on-surface": "#281717",
+                        "primary-fixed": "#ffdad4",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#291800",
+                        "on-primary-fixed": "#410000",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#281717",
+                        "surface-dim": "#f3d3d2",
+                        "surface-variant": "#fcdbda",
+                        "on-secondary-fixed-variant": "#633f00",
+                        "outline": "#8e706c",
+                        "surface-container": "#ffe9e8",
+                        "surface-tint": "#b22b1d",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb955",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface-bright": "#fff8f7",
+                        "tertiary": "#735c00",
+                        "tertiary-fixed": "#ffe088",
+                        "surface-container-low": "#fff0ef",
+                        "background": "#fff8f7",
+                        "surface-container-highest": "#fcdbda"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "gutter": "16px",
+                        "container-margin": "24px",
+                        "base": "8px",
+                        "stack-sm": "12px",
+                        "stack-lg": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Libre Caslon Text"],
+                        "headline-lg-mobile": ["Libre Caslon Text"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-lg": ["Be Vietnam Pro"],
+                        "headline-xl": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md antialiased pb-20 md:pb-0">
+
+<header class="hidden md:flex bg-surface dark:bg-surface-container-high docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex justify-between items-center w-full px-container-margin py-base max-w-7xl mx-auto">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+                Jay Ambe Restaurant
+            </div>
+<nav class="flex gap-stack-md">
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim scale-95 active:scale-90 transition-transform" href="index.html">Home</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim scale-95 active:scale-90 transition-transform" href="menu.html">Menu</a>
+<a class="text-label-lg font-label-lg text-primary dark:text-secondary-fixed-dim border-b-2 border-primary dark:border-secondary-fixed-dim pb-1 scale-95 active:scale-90 transition-transform" href="delivery.html">Delivery</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim scale-95 active:scale-90 transition-transform" href="about.html">About</a>
+</nav>
+<a class="hidden lg:flex items-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-full text-label-lg font-label-lg hover:bg-primary-container hover:text-on-primary-container transition-colors duration-200 shadow-sm" href="tel:+918200305511">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+                Call Now (+91 82003 05511)
+            </a>
+</div>
+</header>
+
+<main class="flex-grow w-full max-w-7xl mx-auto px-container-margin py-stack-md md:py-stack-lg flex flex-col gap-stack-lg">
+
+<section class="relative w-full rounded-3xl overflow-hidden shadow-lg bg-inverse-surface text-inverse-on-surface min-h-[500px] flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-60 mix-blend-overlay" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEkteeVwxFYRjyORxfwoWkDRRCSbgt3YW2j60zoe5SBELv2WZvICDgXNKm1zjVzRZap1gWcwZEahGHz1sFCAFefhTeCAztEaeTC7sqmz3ZiL48OuorZBqm6ZCwSjTEwD6x3QyZ6px5AMxOH6lBm9fvDYZMyAXwVplS-UjAihY06pYt4ycaQGRQwNVIapHvbSxLarnDbML8tKyoeRm4fAVO4UfNM0-bHvVx0Q0aJBNtdRSqytRsJKtd')"></div>
+</div>
+<div class="relative z-10 w-full max-w-3xl p-8 md:p-16 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full text-label-sm font-label-sm uppercase tracking-widest w-max">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">electric_moped</span>
+                    Delivery Service Active
+                </div>
+<h1 class="text-headline-lg-mobile md:text-headline-xl font-headline-lg-mobile md:font-headline-xl text-primary-fixed">
+                    NOW <br/>
+<span class="text-secondary-fixed text-5xl md:text-7xl font-extrabold tracking-tight">WE DELIVER</span><br/>
+                    AT YOUR DOORSTEP!
+                </h1>
+<p class="text-body-lg font-body-lg text-inverse-on-surface/90 max-w-xl">
+                    Craving authentic Punjabi, Chinese, or Kathiyawadi flavors? We bring the taste of Jay Ambe straight to you, hot and fresh.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<a class="inline-flex items-center justify-center gap-2 bg-secondary text-on-secondary px-8 py-4 rounded-xl text-label-lg font-label-lg shadow-[0_4px_20px_rgba(45,27,27,0.08)] hover:bg-secondary-container hover:text-on-secondary-container transition-all hover:-translate-y-1" href="tel:+918200305511">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">phone_in_talk</span>
+                        Call to Order: +91 82003 05511
+                    </a>
+<button class="inline-flex items-center justify-center gap-2 bg-surface text-primary px-8 py-4 rounded-xl text-label-lg font-label-lg shadow-sm hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">restaurant_menu</span>
+                        View Delivery Menu
+                    </button>
+</div>
+</div>
+</section>
+
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant flex items-start gap-4">
+<div class="bg-primary-container text-on-primary-container p-3 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">room_service</span>
+</div>
+<div>
+<h3 class="text-body-lg font-bold text-on-surface mb-1">Fresh &amp; Tasty Food</h3>
+<p class="text-body-md text-on-surface-variant">Delivered hot &amp; fresh, straight from our kitchen to your table.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant flex items-start gap-4">
+<div class="bg-secondary-container text-on-secondary-container p-3 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">two_wheeler</span>
+</div>
+<div>
+<h3 class="text-body-lg font-bold text-on-surface mb-1">Fast &amp; Safe Delivery</h3>
+<p class="text-body-md text-on-surface-variant">On time, every time, handled with the utmost care.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant flex items-start gap-4">
+<div class="bg-tertiary-container text-on-tertiary-container p-3 rounded-full flex-shrink-0">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">home</span>
+</div>
+<div>
+<h3 class="text-body-lg font-bold text-on-surface mb-1">At Your Doorstep</h3>
+<p class="text-body-md text-on-surface-variant">Sit back &amp; enjoy your favorite meals in comfort.</p>
+</div>
+</div>
+</section>
+
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-stack-md">
+
+<div class="flex flex-col gap-6 bg-surface-container-low p-8 rounded-3xl border border-outline-variant">
+<h2 class="text-headline-md font-headline-md text-primary">Delivery Information</h2>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<div>
+<h4 class="font-bold text-on-surface">Delivery Hours</h4>
+<p class="text-on-surface-variant">Lunch: 11:00 AM - 3:00 PM</p>
+<p class="text-on-surface-variant">Dinner: 7:00 PM - 11:00 PM</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div>
+<h4 class="font-bold text-on-surface">Restaurant Location</h4>
+<p class="text-on-surface-variant">Next to BJP Kamalam Karyalay, chowkdi,<br/>Kapurai Village, Vadodara, Gujarat 390004.</p>
+</div>
+</div>
+<div class="flex items-start gap-3 bg-error-container p-4 rounded-xl border border-error/20 mt-4">
+<span class="material-symbols-outlined text-on-error-container mt-1" style="font-variation-settings: 'FILL' 1;">info</span>
+<div>
+<h4 class="font-bold text-on-error-container">Extra Charge Applicable</h4>
+<p class="text-on-error-container/80 text-sm mt-1">Delivery fees are calculated based on your distance from our restaurant in Kapurai Village. A nominal extra charge applies to areas outside our standard 5km delivery radius to ensure quality and speed.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-sm border border-outline-variant h-full min-h-[400px] relative flex flex-col">
+<div class="p-4 bg-surface border-b border-outline-variant z-10">
+<h3 class="font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">map</span>
+                        Delivery Area
+                    </h3>
+</div>
+<div class="flex-grow relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-location="Vadodara, Gujarat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmtbKxeqJHJ6Xl_0yl2B3WmN2mSJa5Ytt5OM6mwqTA4MelIQAkvUF2qgSsJt2VvYQ-JPiNbMcgSeyeAs4IK2InKze6UIkeP55dkeZj_PrUkAGzc4q7TaTZxl2dVHpKIr3KyAxrumhSL4QwZTz5fOlL_tWPMwATBtbI69L5kYWogj2ITzDCzzani5MY1CAWfB58M4MowPOGfFu57Wbdi6mIDSluGe7p0-R09ychJ_uNqvC9wHhTyUzo"/>
+
+<div class="absolute inset-0 bg-primary/5 pointer-events-none"></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest border-t border-outline-variant full-width py-stack-lg mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-md px-container-margin max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<div class="text-headline-sm font-headline-md text-primary-fixed dark:text-primary">
+                    Jay Ambe Restaurant
+                 </div>
+<p class="text-body-md font-body-md text-inverse-on-surface dark:text-on-surface opacity-80">
+                     © 2024 Jay Ambe Restaurant. Serving authentic Punjabi, Chinese, and Kathiyawadi flavors.
+                 </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-x-8 gap-y-4 justify-start md:justify-end">
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="index.html">Home</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="menu.html">Menu</a>
+<a class="text-body-md font-body-md text-secondary-fixed dark:text-secondary font-bold hover:underline transition-all opacity-80 hover:opacity-100" href="delivery.html">Delivery</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="about.html">About</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+
+<nav class="md:hidden bg-surface dark:bg-surface-container-highest docked full-width bottom-0 z-50 shadow-[0_-4px_20px_rgba(45,27,27,0.08)] fixed left-0 w-full flex justify-around items-center px-4 py-2 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface rounded-xl p-2 transition-all w-16" href="index.html">
+<span class="material-symbols-outlined mb-1 text-2xl" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="text-[10px] font-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface rounded-xl p-2 transition-all w-16" href="menu.html">
+<span class="material-symbols-outlined mb-1 text-2xl" style="font-variation-settings: 'FILL' 0;">restaurant_menu</span>
+<span class="text-[10px] font-label-sm">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-xl px-4 py-2 scale-95 transition-all w-auto" href="delivery.html">
+<span class="material-symbols-outlined mb-1 text-2xl" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="text-[10px] font-label-sm whitespace-nowrap">Order Now</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface rounded-xl p-2 transition-all w-16" href="tel:+918200305511">
+<span class="material-symbols-outlined mb-1 text-2xl" style="font-variation-settings: 'FILL' 0;">call</span>
+<span class="text-[10px] font-label-sm">Contact</span>
+</a>
+</nav>
+</body></html>

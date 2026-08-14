@@ -1,0 +1,408 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jay Ambe Restaurant - Now Delivering!</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Libre+Caslon+Text:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#ffedec",
+                        "surface": "#fff8f7",
+                        "secondary": "#835500",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "inverse-primary": "#ffb4a8",
+                        "on-primary-fixed-variant": "#8f0f07",
+                        "on-surface-variant": "#5a413d",
+                        "inverse-surface": "#3f2b2b",
+                        "secondary-container": "#feae2c",
+                        "on-tertiary-container": "#4e3d00",
+                        "secondary-fixed": "#ffddb4",
+                        "on-tertiary-fixed": "#241a00",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#e2bfb9",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-container-high": "#ffe1e0",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#800000",
+                        "on-primary-container": "#ff8371",
+                        "tertiary-container": "#cba72f",
+                        "on-secondary-container": "#6b4500",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "primary": "#570000",
+                        "on-surface": "#281717",
+                        "primary-fixed": "#ffdad4",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#291800",
+                        "on-primary-fixed": "#410000",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#281717",
+                        "surface-dim": "#f3d3d2",
+                        "surface-variant": "#fcdbda",
+                        "on-secondary-fixed-variant": "#633f00",
+                        "outline": "#8e706c",
+                        "surface-container": "#ffe9e8",
+                        "surface-tint": "#b22b1d",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#ffb955",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface-bright": "#fff8f7",
+                        "tertiary": "#735c00",
+                        "tertiary-fixed": "#ffe088",
+                        "surface-container-low": "#fff0ef",
+                        "background": "#fff8f7",
+                        "surface-container-highest": "#fcdbda"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "24px",
+                        "gutter": "16px",
+                        "container-margin": "24px",
+                        "base": "8px",
+                        "stack-sm": "12px",
+                        "stack-lg": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Libre Caslon Text"],
+                        "headline-lg-mobile": ["Libre Caslon Text"],
+                        "headline-lg": ["Libre Caslon Text"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-lg": ["Be Vietnam Pro"],
+                        "headline-xl": ["Libre Caslon Text"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "56px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom ambient shadow for food cards */
+        .shadow-ambient {
+            box-shadow: 0px 4px 20px rgba(45, 27, 27, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container font-body-md text-body-md overflow-x-hidden">
+
+<nav class="bg-surface dark:bg-surface-container-high docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline shadow-sm flex justify-between items-center w-full px-container-margin py-base max-w-7xl mx-auto hidden md:flex">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+            Jay Ambe Restaurant
+        </div>
+<div class="flex items-center space-x-gutter">
+
+<a class="text-label-lg font-label-lg text-primary dark:text-secondary-fixed-dim border-b-2 border-primary dark:border-secondary-fixed-dim pb-1 hover:bg-surface-container-low dark:hover:bg-inverse-surface transition-colors duration-200 scale-95 active:scale-90 transition-transform" href="index.html">
+                Home
+            </a>
+
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-inverse-surface transition-colors duration-200 scale-95 active:scale-90 transition-transform pb-1" href="menu.html">
+                Menu
+            </a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-inverse-surface transition-colors duration-200 scale-95 active:scale-90 transition-transform pb-1" href="delivery.html">
+                Delivery
+            </a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-inverse-surface transition-colors duration-200 scale-95 active:scale-90 transition-transform pb-1" href="about.html">
+                About
+            </a>
+</div>
+<div>
+<a class="bg-primary text-on-primary font-label-lg text-label-lg px-6 py-3 rounded-full hover:bg-primary-fixed-dim hover:text-on-primary-fixed-variant transition-colors shadow-sm scale-95 active:scale-90 transition-transform inline-flex items-center gap-2" href="tel:+918200305511">
+<span class="material-symbols-outlined fill">call</span>
+                Call Now (+91 82003 05511)
+            </a>
+</div>
+</nav>
+
+<header class="md:hidden bg-surface py-4 px-container-margin sticky top-0 z-40 border-b border-surface-variant flex justify-between items-center shadow-sm">
+<div class="text-headline-md font-headline-md font-bold text-primary">
+            Jay Ambe
+        </div>
+<a class="text-primary p-2 bg-primary-container rounded-full flex items-center justify-center" href="tel:+918200305511">
+<span class="material-symbols-outlined fill">call</span>
+</a>
+</header>
+<main class="pb-24 md:pb-0"> 
+
+<section class="relative w-full overflow-hidden bg-surface-container-lowest pt-8 md:pt-16 pb-16 md:pb-24">
+
+<div class="absolute inset-0 bg-gradient-to-br from-surface to-surface-container-low opacity-50 z-0"></div>
+<div class="max-w-7xl mx-auto px-container-margin relative z-10 grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+
+<div class="flex flex-col items-center md:items-start text-center md:text-left space-y-stack-sm">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm mb-4 shadow-sm border border-secondary-fixed/50">
+<span class="material-symbols-outlined" style="font-size: 16px;">restaurant</span>
+                        PUNJABI • CHINESE • KATHIYAWADI
+                    </div>
+<h1 class="font-headline-xl text-headline-xl md:text-[64px] md:leading-[72px] text-primary mb-2">
+                        NOW WE <br/>
+<span class="text-secondary-container drop-shadow-md">DELIVER</span>
+</h1>
+<div class="bg-primary text-on-primary font-headline-md text-headline-md px-6 py-2 transform -skew-x-12 inline-block mb-6 shadow-ambient">
+<span class="inline-block transform skew-x-12">AT YOUR DOORSTEP!</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-8">
+                        Experience the authentic taste of Jay Ambe Restaurant from the comfort of your home. Fresh, hot, and delicious food delivered fast.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+<button class="bg-primary text-on-primary font-label-lg text-label-lg px-8 py-4 rounded-xl hover:bg-on-primary-fixed hover:shadow-lg transition-all flex items-center justify-center gap-2 shadow-ambient w-full sm:w-auto">
+<span class="material-symbols-outlined">shopping_bag</span>
+                            Order Now
+                        </button>
+<a class="bg-surface text-primary border-2 border-primary font-label-lg text-label-lg px-8 py-4 rounded-xl hover:bg-surface-container transition-all flex items-center justify-center gap-2 w-full sm:w-auto" href="#menu-preview">
+                            Explore Menu
+                        </a>
+</div>
+</div>
+
+<div class="relative h-[400px] md:h-[600px] w-full rounded-2xl overflow-hidden shadow-ambient bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnAsw0nthvCm-f6smVq7Unec5P9j6y7VjRMsH76r37FyQKjVv5G5NQAsZfeA75u6iVVyqiZRifbYvgFBU91xWW6ErDen8274adsVxCb4DuyMVrhH8b3JLykklczh-0KcW3gJ6IikZKKy6S0oUbLfMSNChIPhtvpHEGLJMnZ_ySqpxIe5JBxFoeLnwzxQbaMKbZsZ_q76XsJ_Lcyzc9NObQQvg_tVRqT2jC2cwv6XK98zUMalwZyefd"/>
+
+<div class="absolute top-8 right-8 bg-surface p-4 rounded-2xl shadow-ambient transform rotate-3 flex items-center gap-3 border border-outline-variant/30">
+<div class="w-12 h-12 rounded-full bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined fill">local_fire_department</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Status</p>
+<p class="font-headline-md text-headline-md text-primary" style="font-size: 18px; line-height: 24px;">Hot &amp; Fresh</p>
+</div>
+</div>
+<div class="absolute bottom-8 left-8 bg-primary text-on-primary p-4 rounded-full shadow-ambient flex flex-col items-center justify-center border-4 border-surface w-28 h-28 transform -rotate-6">
+<span class="font-headline-md text-headline-md text-secondary-container leading-tight text-center" style="font-size: 20px;">EXTRA<br/>CHARGE</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface text-center">APPLICABLE</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="bg-primary py-16 relative overflow-hidden">
+
+<div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="max-w-7xl mx-auto px-container-margin relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-outline/30">
+
+<div class="flex flex-col items-center text-center p-6 space-y-4">
+<div class="w-20 h-20 rounded-full bg-secondary-container flex items-center justify-center shadow-lg transform hover:scale-105 transition-transform">
+<span class="material-symbols-outlined fill text-primary" style="font-size: 40px;">room_service</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary-container mb-2">Fresh &amp; Tasty Food</h3>
+<p class="font-body-md text-body-md text-on-primary/90">Delivered Hot &amp; Fresh to your table.</p>
+</div>
+</div>
+
+<div class="flex flex-col items-center text-center p-6 space-y-4 pt-8 md:pt-6">
+<div class="w-20 h-20 rounded-full bg-secondary-container flex items-center justify-center shadow-lg transform hover:scale-105 transition-transform">
+<span class="material-symbols-outlined fill text-primary" style="font-size: 40px;">moped</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary-container mb-2">Fast &amp; Safe Delivery</h3>
+<p class="font-body-md text-body-md text-on-primary/90">On Time, Every Time. Reliable service.</p>
+</div>
+</div>
+
+<div class="flex flex-col items-center text-center p-6 space-y-4 pt-8 md:pt-6">
+<div class="w-20 h-20 rounded-full bg-secondary-container flex items-center justify-center shadow-lg transform hover:scale-105 transition-transform">
+<span class="material-symbols-outlined fill text-primary" style="font-size: 40px;">home</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-secondary-container mb-2">At Your Doorstep</h3>
+<p class="font-body-md text-body-md text-on-primary/90">Sit Back &amp; Enjoy! We bring the feast to you.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-24 bg-surface relative" id="menu-preview">
+<div class="max-w-7xl mx-auto px-container-margin">
+<div class="text-center mb-16">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-widest mb-2 block">Taste the Tradition</span>
+<h2 class="font-headline-xl text-headline-xl md:text-[48px] text-primary">Our Signature Cuisines</h2>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+
+<div class="md:col-span-8 relative rounded-3xl overflow-hidden group shadow-ambient cursor-pointer md:h-full min-h-[300px]">
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNJSKjuLIHbfBwkzXBpPa7oU0fwsu49974Mjlu93ntfVQ7hQHq5Ipkvyyh3U3w7bFVf78JD_51fVqs0eZurEm9WvYeD7KJw4NKyuPJEoZ1-Ni0aDMxK6iZ0frtCsNKM8nKSwScmBRYAl-bU0a-uLcXCRyCVx7E6htrvJ2RXGWho6CsWQXCmUpdG_dovYORYb93f-Vk20I2XU582geLmzF2s6RNNUkWHvXCvnms5dN7SzYtqgcLjgr7"/>
+<div class="absolute inset-0 p-8 flex flex-col justify-end z-20">
+<div class="bg-surface/90 backdrop-blur-md p-6 rounded-2xl w-max max-w-full">
+<h3 class="font-headline-lg text-headline-lg md:text-[36px] text-primary mb-1">Authentic Punjabi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-size: 18px;">local_fire_department</span>
+                                    Rich curries, fresh tandoori breads.
+                                </p>
+</div>
+</div>
+</div>
+
+<div class="md:col-span-4 flex flex-col gap-6 h-full">
+
+<div class="relative rounded-3xl overflow-hidden group shadow-ambient cursor-pointer flex-1 min-h-[250px]">
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtWrp6ozXMqUArAzjiUW6aCTaVFtJLew86W8k9JNx2k5e1zWN8snHlT4TBTOWZcM25HCWJ-Tl7M63LhQERU_kjEG-DQ5-JQlNkg96hP8-_Xc_Pr8A-8CPSAETqCzhcMjpXzaga4JY5gWZXDOD8vkxZvTvNczit32hP8Ie0vqBHvq1PrGaZQKLXALn_vnK50WstRG1BRcENjidnYpqWxKhnuP4f_fkNeJf5riIMEyO3it86_XRWpdZ7"/>
+<div class="absolute inset-0 p-6 flex flex-col justify-end z-20">
+<div class="bg-surface/90 backdrop-blur-md p-4 rounded-xl w-max max-w-full">
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Indo-Chinese</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Spicy &amp; Tangy</p>
+</div>
+</div>
+</div>
+
+<div class="relative rounded-3xl overflow-hidden group shadow-ambient cursor-pointer flex-1 min-h-[250px]">
+<div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-colors z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4AMa4P7d5GAjKmxPH_Rlw9FHe_krpLUkPlNbQoH5r5pNt2AkZFHGivKlg38CyoKdKM0e_NR776Ymm4sw8jMv5CplrWwEJx1XM7fw-VjyGZBRgkOx7vbTGDY7SERmJNSDHMAEroXLe1aPFkX20ctFBNGHGtRQHb4XbGPGLWs-B0VKI6afk0k1uyhUuw_zg0bk5_TjiD6Rw7t_Yg2m9lbLUB66dPekNfGRrMJxfzMQYCWMwtY_VnT75"/>
+<div class="absolute inset-0 p-6 flex flex-col justify-end z-20">
+<div class="bg-surface/90 backdrop-blur-md p-4 rounded-xl w-max max-w-full">
+<h3 class="font-headline-md text-headline-md text-primary mb-1">Desi Kathiyawadi</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Traditional Flavors</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-transparent border-2 border-primary text-primary font-label-lg text-label-lg px-8 py-3 rounded-full hover:bg-primary hover:text-on-primary transition-colors inline-flex items-center gap-2">
+                        View Full Menu
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+
+<section class="py-24 bg-surface-container-low relative overflow-hidden">
+<div class="max-w-4xl mx-auto px-container-margin relative z-10 text-center">
+<div class="mb-8">
+<span class="font-headline-lg text-headline-lg text-secondary italic border-b border-secondary/30 pb-2 inline-block px-8">Call Now</span>
+</div>
+<a class="group inline-flex flex-col md:flex-row items-center gap-6 bg-surface p-6 md:p-8 rounded-3xl shadow-ambient hover:shadow-lg transition-all border border-outline-variant/50 mb-12 transform hover:-translate-y-1" href="tel:+918200305511">
+<div class="w-16 h-16 md:w-20 md:h-20 bg-secondary-container rounded-2xl flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined fill" style="font-size: 40px;">call</span>
+</div>
+<div class="text-center md:text-left">
+<div class="font-headline-xl text-[36px] md:text-[56px] font-bold text-primary tracking-tight">
+                            +91 82003 05511
+                        </div>
+<div class="font-label-lg text-label-lg text-on-surface-variant mt-2 uppercase tracking-widest">
+                            Tap to order immediately
+                        </div>
+</div>
+</a>
+<div class="flex items-start justify-center gap-4 max-w-2xl mx-auto text-left bg-surface/50 p-6 rounded-2xl backdrop-blur-sm border border-outline-variant/30">
+<div class="mt-1">
+<span class="material-symbols-outlined fill text-secondary" style="font-size: 28px;">location_on</span>
+</div>
+<div>
+<h4 class="font-headline-md text-[20px] text-primary mb-1">Restaurant Location</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                            next to BJP Kamalam Karyalay, chowkdi,<br/>
+                            Kapurai Village, Vadodara, Gujarat 390004.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest border-t border-outline-variant full-width py-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-stack-md px-container-margin max-w-7xl mx-auto">
+
+<div class="col-span-1 md:col-span-2 space-y-4">
+<div class="text-headline-sm font-headline-md text-primary-fixed dark:text-primary">
+                    Jay Ambe Restaurant
+                </div>
+<p class="text-body-md font-body-md text-inverse-on-surface dark:text-on-surface max-w-sm">
+                    © 2024 Jay Ambe Restaurant. Serving authentic Punjabi, Chinese, and Kathiyawadi flavors.
+                </p>
+</div>
+
+<div class="flex flex-col space-y-3">
+<h4 class="text-headline-sm font-headline-md text-primary-fixed dark:text-primary mb-2">Links</h4>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="index.html">Home</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="menu.html">Menu</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="delivery.html">Delivery</a>
+</div>
+
+<div class="flex flex-col space-y-3">
+<h4 class="text-headline-sm font-headline-md text-primary-fixed dark:text-primary mb-2">Legal</h4>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="about.html">About</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-body-md font-body-md text-inverse-on-surface/80 dark:text-on-surface/80 hover:text-secondary-fixed hover:underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+</div>
+</div>
+</footer>
+
+<nav class="docked full-width bottom-0 md:hidden z-50 shadow-[0_-4px_20px_rgba(45,27,27,0.08)] bg-surface dark:bg-surface-container-highest shadow-lg fixed left-0 w-full flex justify-around items-center px-4 py-2 pb-safe border-t border-outline-variant/20">
+
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-xl px-4 py-1 hover:bg-surface-container dark:hover:bg-inverse-surface Active: scale-95 transition-all" href="index.html">
+<span class="material-symbols-outlined fill">home</span>
+<span class="text-label-sm font-label-sm mt-1">Home</span>
+</a>
+
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface Active: scale-95 transition-all px-4 py-1 rounded-xl" href="menu.html">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="text-label-sm font-label-sm mt-1">Menu</span>
+</a>
+
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface Active: scale-95 transition-all px-4 py-1 rounded-xl" href="delivery.html">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-label-sm font-label-sm mt-1">Order Now</span>
+</a>
+
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface Active: scale-95 transition-all px-4 py-1 rounded-xl" href="tel:+918200305511">
+<span class="material-symbols-outlined">call</span>
+<span class="text-label-sm font-label-sm mt-1">Contact</span>
+</a>
+</nav>
+
+<script>
+        // Simple script to handle bottom nav active states visually if needed, 
+        // though server-side rendering is preferred as per instructions.
+        document.addEventListener('DOMContentLoaded', () => {
+            const bottomNavLinks = document.querySelectorAll('nav.fixed.bottom-0 a');
+            bottomNavLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Remove active classes from all
+                    bottomNavLinks.forEach(l => {
+                        l.className = 'flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container dark:hover:bg-inverse-surface Active: scale-95 transition-all px-4 py-1 rounded-xl';
+                        l.querySelector('span.material-symbols-outlined').classList.remove('fill');
+                    });
+                    
+                    // Add active classes to clicked
+                    this.className = 'flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-xl px-4 py-1 hover:bg-surface-container dark:hover:bg-inverse-surface Active: scale-95 transition-all';
+                    this.querySelector('span.material-symbols-outlined').classList.add('fill');
+                });
+            });
+        });
+    </script>
+</body></html>
